@@ -1,11 +1,6 @@
 # Reinforcement-Learning-Q-Learning-in-5x5-Grid-World
 This repository contains a Reinforcement Learning project that implements the Q-Learning algorithm to train an agent in a 5x5 Grid World environment. The goal is for the agent to navigate from a starting point to a target destination while avoiding obstacles.
 
-## Team Members
-* Nukri Munjishvili
-* Saba Macharashvili
-* Guram Kharatishvili
-
 ## Project Overview
 The project simulates a discrete environment (Grid World) where an agent must learn the optimal path through trial and error. The problem is modeled as a Markov Decision Process (MDP).
 
@@ -48,10 +43,6 @@ After training, the agent successfully converges to an optimal policy. The noteb
 
 ეს რეპოზიტორია მოიცავს განმტკიცებითი სწავლების (Reinforcement Learning) პროექტს, სადაც რეალიზებულია Q-Learning ალგორითმი. პროექტის მიზანია, აგენტმა ისწავლოს ოპტიმალური გზა 5x5 უჯრიან სამყაროში, მიაღწიოს მიზანს და თავი აარიდოს დაბრკოლებებს.
 
-## ჯგუფის წევრები
-* ნუკრი მუნჯიშვილი
-* საბა მაჭარაშვილი
-* გურამ ხარატიშვილი
 
 ## პროექტის მიმოხილვა
 პროექტი ახდენს დისკრეტული გარემოს სიმულაციას, სადაც აგენტი ცდისა და შეცდომის მეთოდით სწავლობს. ამოცანა მოდელირებულია როგორც მარკოვის გადაწყვეტილების პროცესი (MDP).
